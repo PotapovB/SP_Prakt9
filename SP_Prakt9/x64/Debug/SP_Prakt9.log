@@ -1,0 +1,4 @@
+﻿  SP_Prakt9.cpp
+C:\Users\log2\Downloads\SP_Prakt9\SP_Prakt9\SP_Prakt9.cpp(72,13): warning C4311: приведение типов: усечение указателя из "HANDLE" в "int"
+C:\Users\log2\Downloads\SP_Prakt9\SP_Prakt9\SP_Prakt9.cpp(72,13): warning C4302: приведение типов: усечение из "HANDLE" к "int"
+  SP_Prakt9.vcxproj -> C:\Users\log2\Downloads\SP_Prakt9\x64\Debug\SP_Prakt9.exe
